@@ -1,1 +1,1 @@
-This file is uploaded from the terminal for testing purposes 
+This file is uploaded from the terminal to github repo for testing purposes 
